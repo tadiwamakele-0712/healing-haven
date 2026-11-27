@@ -623,21 +623,6 @@ ul {
   transform: scale(1.06);
 }
 
-.img-oils-zoom {
-  object-position: 48% 52%;
-  transform: scale(1.22);
-  transform-origin: center center;
-}
-
-.service:hover .service-image img.img-oils-zoom {
-  transform: scale(1.28);
-}
-
-.collage-main.img-oils-zoom {
-  object-position: 48% 48%;
-  transform: scale(1.18);
-}
-
 .service-body h3 {
   color: var(--burgundy-deep);
   margin-bottom: 0.35rem;
