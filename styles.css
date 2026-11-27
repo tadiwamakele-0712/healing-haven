@@ -624,18 +624,18 @@ ul {
 }
 
 .img-oils-zoom {
-  object-position: 48% 58%;
-  transform: scale(1.55);
+  object-position: 48% 52%;
+  transform: scale(1.22);
   transform-origin: center center;
 }
 
 .service:hover .service-image img.img-oils-zoom {
-  transform: scale(1.65);
+  transform: scale(1.28);
 }
 
 .collage-main.img-oils-zoom {
-  object-position: 48% 55%;
-  transform: scale(1.45);
+  object-position: 48% 48%;
+  transform: scale(1.18);
 }
 
 .service-body h3 {
