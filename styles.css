@@ -1145,25 +1145,27 @@ ul {
   }
 
   .hero {
-    min-height: unset;
-    display: grid;
-    grid-template: 1fr / 1fr;
-    align-items: stretch;
+    min-height: 0;
+    height: auto;
+    display: block;
+    overflow: visible;
+    padding-top: 4.5rem;
   }
 
   .hero-media {
     position: relative;
-    grid-area: 1 / 1;
     inset: auto;
+    width: 100%;
   }
 
   .hero-image {
     width: 100%;
-    height: auto;
-    object-fit: contain;
+    max-width: 100%;
+    height: auto !important;
+    object-fit: contain !important;
     object-position: center center;
-    transform: none;
-    animation: none;
+    transform: none !important;
+    animation: none !important;
   }
 
   .hero-veil {
@@ -1172,9 +1174,9 @@ ul {
   }
 
   .hero-content {
-    grid-area: 1 / 1;
-    align-self: end;
-    padding: 5.5rem 1.2rem 2.25rem;
+    position: relative;
+    z-index: 1;
+    padding: 1.5rem 1.2rem 2.25rem;
   }
 
   .section {
